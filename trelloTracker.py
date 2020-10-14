@@ -3,7 +3,7 @@ import json
 import re
 import string
 def removePunc(string):
-    pattern = re.compile(r'[^:;,.\/_=+)(*&^543@#!?]*')
+    pattern = re.compile(r'[^:;,.\/_=+)(*&^@#!?]*')
     return pattern.match(string).group(0).strip()
 req = requests.get("https://api.trello.com/1/lists/5f7ccbc72fa701324f9a88d8/cards?key=acad9e4b7ea218ba1667b7ad1e050ae8&token=d6090197a61f0f1af8a5790742bfed1137552e1b0f8379c65c2fb5cfe96e0b9f")
 dic = req.json()
@@ -17,6 +17,7 @@ for item in dic:
         storyId = regex.group(1)
         risk = regex.group(4)
         storyPoint = regex.group(3)
+        
         desc = regex.group(2)
         removePunc(risk)
         content[label].append((storyId.strip(),desc.strip(),removePunc(storyPoint.strip()),removePunc(risk.strip())))
