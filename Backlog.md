@@ -33,7 +33,7 @@
      + **StoryPoint**: 1
      + **Risk**: low 
   - ## US 2.03.01
-     + **Rationale**: Allow user to view profile of username associated to a book ,
+     + **Rationale**: Allow user to view profile of username associated to a book.
      + **StoryPoint**: 3
      + **Risk**: small 
 - # Searching
@@ -99,7 +99,7 @@
      + **StoryPoint**: 3
      + **Risk**: low 
   - ## US 08.03.01
-     + **Rationale**: this will enable users to look at the uploaded photos to actually get a perceived look at the book they are puchasing/borrowing as to gauge it's condition,
+     + **Rationale**: this will enable users to look at the uploaded photos to actually get a perceived look at the book they are puchasing/borrowing as to gauge it's condition.
      + **StoryPoint**: 4
      + **Risk**: low 
 - # Location
@@ -108,6 +108,6 @@
      + **StoryPoint**: 5
      + **Risk**: medium 
   - ## US 09.02.01
-     + **Rationale**: this will allow users to plan ahead and set their expectations when going to receive their borrowed book,
+     + **Rationale**: this will allow users to plan ahead and set their expectations when going to receive their borrowed book.
      + **StoryPoint**: 6
      + **Risk**: medium 
