@@ -33,7 +33,7 @@
      + **StoryPoint**: 1
      + **Risk**: low 
   - ## US 2.03.01
-     + **Rationale**: Allow user to view profile of username associated to a book ,
+     + **Rationale**: Allow user to view profile of username associated to a book
      + **StoryPoint**: 
      + **Risk**: small 
 - # Searching
@@ -69,24 +69,24 @@
      + **Risk**: small 
 - # Borrowing
   - ## US 06.01.01
-     + **Rationale**: : Give Owner the ability to receive an ISBN code and then mark one copy of the corresponding book as borrowed.
+     + **Rationale**: Give Owner the ability to receive an ISBN code and then mark one copy of the corresponding book as borrowed.
      + **StoryPoint**: 1
      + **Risk**: Low 
   - ## US 06.02.01
-     + **Rationale**: : Give Borrower the ability to verify that a given book (by ISBN) is borrowed, and that the borrower is him.
+     + **Rationale**: Give Borrower the ability to verify that a given book (by ISBN) is borrowed, and that the borrower is him.
      + **StoryPoint**: 1
      + **Risk**: Low 
   - ## US 06.03.01
-     + **Rationale**: : Give Borrower the ability to view the list of books they have borrowed, showing the description and the Owner's name of each book.
+     + **Rationale**: Give Borrower the ability to view the list of books they have borrowed, showing the description and the Owner's name of each book.
      + **StoryPoint**: 
      + **Risk**: Low 
 - # Returning
   - ## US 07.01.01
-     + **Rationale**: : Enable Borrower to return a book by using an ISBN code that is in his list of books borrowing, and then mark that book as available.
+     + **Rationale**: Enable Borrower to return a book by using an ISBN code that is in his list of books borrowing, and then mark that book as available.
      + **StoryPoint**: 2
      + **Risk**: Low 
   - ## US 07.02.01
-     + **Rationale**: : Give Owner the ability to receive an ISBN code, and after verifying that it is in his owned books, mark one copy as available.
+     + **Rationale**: Give Owner the ability to receive an ISBN code, and after verifying that it is in his owned books, mark one copy as available.
      + **StoryPoint**: 2
      + **Risk**: Low 
 - # Photographs
@@ -99,7 +99,7 @@
      + **StoryPoint**: 
      + **Risk**: low 
   - ## US 08.03.01
-     + **Rationale**: this will enable users to look at the uploaded photos to actually get a perceived look at the book they are puchasing/borrowing as to gauge it's condition,
+     + **Rationale**: this will enable users to look at the uploaded photos to actually get a perceived look at the book they are puchasing/borrowing as to gauge it's condition
      + **StoryPoint**: 
      + **Risk**: low 
 - # Location
@@ -108,6 +108,6 @@
      + **StoryPoint**: 
      + **Risk**: medium 
   - ## US 09.02.01
-     + **Rationale**: this will allow users to plan ahead and set their expectations when going to receive their borrowed book,
+     + **Rationale**: this will allow users to plan ahead and set their expectations when going to receive their borrowed book
      + **StoryPoint**: 6
      + **Risk**: medium 
