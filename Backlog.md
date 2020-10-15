@@ -41,12 +41,8 @@
      + **StoryPoint**: 1
      + **Risk**: low 
   - ## US 2.03.01
-<<<<<<< HEAD
      + **Story**:  As an owner or borrower, I want a profile with a unique username and my contact information.
      + **Rationale**: Allow user to view profile of username associated to a book ,
-=======
-     + **Rationale**: Allow user to view profile of username associated to a book.
->>>>>>> 805598cefb9f1b0cea2d0483036002f0035a21c8
      + **StoryPoint**: 3
      + **Risk**: small 
 - # Searching
@@ -141,12 +137,8 @@
      + **StoryPoint**: 3
      + **Risk**: low 
   - ## US 08.03.01
-<<<<<<< HEAD
      + **Story**:  As an owner or borrower, I want to view any attached photograph for a book.
      + **Rationale**: this will enable users to look at the uploaded photos to actually get a perceived look at the book they are puchasing/borrowing as to gauge it's condition,
-=======
-     + **Rationale**: this will enable users to look at the uploaded photos to actually get a perceived look at the book they are puchasing/borrowing as to gauge it's condition.
->>>>>>> 805598cefb9f1b0cea2d0483036002f0035a21c8
      + **StoryPoint**: 4
      + **Risk**: low 
 - # Location
@@ -156,11 +148,7 @@
      + **StoryPoint**: 5
      + **Risk**: medium 
   - ## US 09.02.01
-<<<<<<< HEAD
      + **Story**:  As a borrower, I want to view the geo location of where to receive a book I will be borrowing.
      + **Rationale**: this will allow users to plan ahead and set their expectations when going to receive their borrowed book,
-=======
-     + **Rationale**: this will allow users to plan ahead and set their expectations when going to receive their borrowed book.
->>>>>>> 805598cefb9f1b0cea2d0483036002f0035a21c8
      + **StoryPoint**: 6
      + **Risk**: medium 
