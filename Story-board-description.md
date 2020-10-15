@@ -1,1 +1,2 @@
-##Story board description:![](https://github.com/CMPUT301F20T11/Cloud8/doc/ProjectMockups/StoryBoardDescription.png)
+##Story board description:
+[[images/StoryBoardDescription.png]]
