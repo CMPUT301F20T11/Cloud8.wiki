@@ -40,5 +40,8 @@
 * To do
   * Class test cases
   * Create Intent tests
+  * US 01.02.01 - Book scan
+  * US 01.05.01 - Book list filter
   * US 08.02.01 - Delete photo
+
 
