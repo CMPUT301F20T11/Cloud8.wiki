@@ -10,5 +10,3 @@
 - [ZiQing Ma](https://github.com/zma9216)
 
 [**Check out our Trello board**](https://trello.com/b/1qrhQzPa/cloud8)
-
-### Project Part 2
