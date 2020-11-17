@@ -24,29 +24,29 @@
      + **Rationale**: This will allow the user to view their collection of books more efficiently.
      + **StoryPoint**: 2
      + **Risk**: small 
-  - ## US 01.06.01
+  - ## US 01.06.01[DONE]
      + **Story**:  As an owner, I want to view and edit a book description in my books.
      + **Rationale**: This will give the user more options on how to manage their books.
      + **StoryPoint**: 2
      + **Risk**: small 
 - # User profile
-  - ## US 02.01.01
+  - ## US 02.01.01[DONE]
      + **Story**:  As an owner or borrower, I want to retrieve and show the profile of a presented username.
      + **Rationale**: Allows the user to view their own profile, along with their unique userid and contact information.
      + **StoryPoint**: 1
      + **Risk**: low 
-  - ## US 02.02.01
+  - ## US 02.02.01[DONE]
      + **Story**:  As an owner or borrower, I want to edit the contact information in my profile.
      + **Rationale**: Allows the user to edit/update their existing personal contact information.
      + **StoryPoint**: 1
      + **Risk**: low 
-  - ## US 2.03.01
+  - ## US 2.03.01[DONE]
      + **Story**:  As an owner or borrower, I want a profile with a unique username and my contact information.
      + **Rationale**: Allow user to view profile of username associated to a book ,
      + **StoryPoint**: 3
      + **Risk**: small 
 - # Searching
-  - ## US 03.01.01
+  - ## US 03.01.01[DONE]
      + **Story**:  As a borrower, I want to specify a keyword, and search for all books that are not currently accepted or borrowed whose description contains the keyword.
      + **Rationale**: Allows the user to search for available books based on the keywords they specified and retrieve those with descriptions that contain them.
      + **StoryPoint**: 2
@@ -62,7 +62,7 @@
      + **Rationale**: Allow the user to request books that are available.
      + **StoryPoint**: 2
      + **Risk**: low 
-  - ## US 04.02.01
+  - ## US 04.02.01[DONE]
      + **Story**:  As a borrower, I want to view a list of books I have requested, each book with its description, owner username, and status.
      + **Rationale**: Enable the user to view all their outgoing requested books along with each book's description, owner, username, and status.
      + **StoryPoint**: 5
@@ -93,7 +93,7 @@
      + **Rationale**: Gives user notification when one of their requests are accepted.
      + **StoryPoint**: 1
      + **Risk**: small 
-  - ## US 5.04.01
+  - ## US 5.04.01[DONE]
      + **Story**:  As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username.
      + **Rationale**: Allow user to view their accepted requests.
      + **StoryPoint**: 2
@@ -109,7 +109,7 @@
      + **Rationale**: : Give Borrower the ability to verify that a given book (by ISBN) is borrowed, and that the borrower is him.
      + **StoryPoint**: 1
      + **Risk**: Low 
-  - ## US 06.03.01
+  - ## US 06.03.01[DONE]
      + **Story**:  As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username.
      + **Rationale**: : Give Borrower the ability to view the list of books they have borrowed, showing the description and the Owner's name of each book.
      + **StoryPoint**: 5
@@ -126,17 +126,17 @@
      + **StoryPoint**: 2
      + **Risk**: Low 
 - # Photographs
-  - ## US 08.01.01
+  - ## US 08.01.01[DONE]
      + **Story**:  As an owner, I want to optionally attach a photograph to a book of mine.
      + **Rationale**: This will enable users to upload a photo showcasing the condition and look of the book, which allows customers to make a more informed decision about their purchase.
      + **StoryPoint**: 4
      + **Risk**: medium 
-  - ## US 08.02.01
+  - ## US 08.02.01[DONE]
      + **Story**:  As an owner, I want to delete any attached photograph for a book of mine.
      + **Rationale**: this will enable the correction of errors if you upload an incorrect or unclear image.
      + **StoryPoint**: 3
      + **Risk**: low 
-  - ## US 08.03.01
+  - ## US 08.03.01[DONE]
      + **Story**:  As an owner or borrower, I want to view any attached photograph for a book.
      + **Rationale**: this will enable users to look at the uploaded photos to actually get a perceived look at the book they are puchasing/borrowing as to gauge it's condition,
      + **StoryPoint**: 4
