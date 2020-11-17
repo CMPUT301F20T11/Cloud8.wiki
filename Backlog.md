@@ -1,25 +1,25 @@
 - # Book
-  - ## US 01.01.01
+  - ## US 01.01.01[DONE]
      + **Story**:  As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN).
      + **Rationale**: This will enable users to store books and allow for efficient search of books.
      + **StoryPoint**: 2
      + **Risk**: low 
-  - ## US 01.02.01
+  - ## US 01.02.01[DONE]
      + **Story**:  As an owner, I want the book description by scanning it off the book (at least the ISBN).
      + **Rationale**: This will allow users to identify books easily.It will also increase the uniqueness of each book.
      + **StoryPoint**: 5
      + **Risk**: low 
-  - ## US 01.03.01
+  - ## US 01.03.01[DONE]
      + **Story**:  As an owner or borrower, I want a book to have a status to be one of: available, requested, accepted, or borrowed.
      + **Rationale**: This will allow the user to monitor the status of the book.
      + **StoryPoint**: 2
      + **Risk**: low 
-  - ## US 01.04.01
+  - ## US 01.04.01[DONE]
      + **Story**:  As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers.
      + **Rationale**: This will allow the user to view their collection of books.
      + **StoryPoint**: 5
      + **Risk**: medium 
-  - ## US 01.05.01
+  - ## US 01.05.01[DONE]
      + **Story**:  As an owner, I want to view a list of all my books, filtered by status.
      + **Rationale**: This will allow the user to view their collection of books more efficiently.
      + **StoryPoint**: 2
