@@ -43,5 +43,45 @@
   * US 01.02.01 - Book scan
   * US 01.05.01 - Book list filter
   * US 08.02.01 - Delete photo
+# November 9-15
+* Have done
+  * US 01.02.01 - Book scan
+  * US 01.05.01 - Book list filter
+  * US 04.02.01 - Requested fragment
+  * US 05.04.01 - Accepted Books Fragment
+  * US 08.02.01 - Delete photo
+  * Changed upload schematic for photo's
+  * Instrument/intent test for adding, deleting, viewing, filtering, login, and editing
+* To do
+  * Fix addbook activity bug (returns to sign in)
+  * US 02.03.01 - View user
+  * US 03.xx.xx - Searching for books
+  * US 04.xx.xx - Requesting 
+  * US 06.xx.xx - Borrowing
+  * US 07.xx.xx - Returning
+  * Start geo location api
+# November 16-22
+* Have done
+  * Team logo and app icon created
+  * US 02.03.01 - View user
+  * US 03.01.01 - Find book fragment
+  * US 03.02.01 - Find book result adapter
+  * US 04.01.01 - Requesting available books
+  * US 04.02.01 - Request books fragment
+  * US 04.04.01 - Incoming requests fragment
+  * US 05.02.01 - Declining requests
+  * US 09.01.01 - Geo location specification
+* To do
+  * Change notification system
+  * Fix viewbook not showing picture bug
+  * Allow for non gps enabled device setGeo functionality
+  * Need to modify addBook to check for existing books in database
+  * Finish remaining user stories
+  * Update UI
+  * Update UML
+  * Update Storyboard
+# November 23-29
+  
+
 
 
