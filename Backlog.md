@@ -51,13 +51,13 @@
      + **Rationale**: Allows the user to search for available books based on the keywords they specified and retrieve those with descriptions that contain them.
      + **StoryPoint**: 2
      + **Risk**: low 
-  - ## US 03.02.01
+  - ## US 03.02.01[DONE]
      + **Story**:  As a borrower, I want search results to show each book with its description, owner username, and status.
      + **Rationale**: Allows the user to view the description, owner's username, and availability of each book in their search results.
      + **StoryPoint**: 4
      + **Risk**: medium 
 - # Requesting
-  - ## US 04.01.01
+  - ## US 04.01.01[DONE]
      + **Story**:  As a borrower, I want to request a book that is not currently accepted or borrowed.
      + **Rationale**: Allow the user to request books that are available.
      + **StoryPoint**: 2
@@ -67,23 +67,23 @@
      + **Rationale**: Enable the user to view all their outgoing requested books along with each book's description, owner, username, and status.
      + **StoryPoint**: 5
      + **Risk**: medium 
-  - ## US 04.03.01
+  - ## US 04.03.01[DONE]
      + **Story**:  As an owner, I want to be notified of a request.
      + **Rationale**: Notify the user for incoming book requests.
      + **StoryPoint**: 3
      + **Risk**: medium 
-  - ## US 04.04.01
+  - ## US 04.04.01[DONE]
      + **Story**:  As an owner, I want to view all the requests on one of my books.
      + **Rationale**: Enable the user to view all incoming requests for their book.
      + **StoryPoint**: 3
      + **Risk**: low 
 - # Accepting
-  - ## US 5.01.01
+  - ## US 5.01.01[DONE]
      + **Story**:  As an owner, I want to accept a request on one of my books. (Any other requests on the book are declined.)
      + **Rationale**: Allows user to accept certain request for a book. This will automatically decline any other requests. List of requests should be ordered by book name.
      + **StoryPoint**: 3
      + **Risk**: small 
-  - ## US 5.02.01
+  - ## US 5.02.01[DONE]
      + **Story**:  As an owner, I want to decline a request on one of my books.
      + **Rationale**: Allows user to decline any incoming requests to their books.
      + **StoryPoint**: 2
@@ -99,12 +99,12 @@
      + **StoryPoint**: 2
      + **Risk**: small 
 - # Borrowing
-  - ## US 06.01.01
+  - ## US 06.01.01[DONE]
      + **Story**:  As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.
      + **Rationale**: : Give Owner the ability to receive an ISBN code and then mark one copy of the corresponding book as borrowed.
      + **StoryPoint**: 1
      + **Risk**: Low 
-  - ## US 06.02.01
+  - ## US 06.02.01[DONE]
      + **Story**:  As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it.
      + **Rationale**: : Give Borrower the ability to verify that a given book (by ISBN) is borrowed, and that the borrower is him.
      + **StoryPoint**: 1
@@ -115,12 +115,12 @@
      + **StoryPoint**: 5
      + **Risk**: Low 
 - # Returning
-  - ## US 07.01.01
+  - ## US 07.01.01[DONE]
      + **Story**:  As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.
      + **Rationale**: : Enable Borrower to return a book by using an ISBN code that is in his list of books borrowing, and then mark that book as available.
      + **StoryPoint**: 2
      + **Risk**: Low 
-  - ## US 07.02.01
+  - ## US 07.02.01[DONE]
      + **Story**:  As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.
      + **Rationale**: : Give Owner the ability to receive an ISBN code, and after verifying that it is in his owned books, mark one copy as available.
      + **StoryPoint**: 2
@@ -142,12 +142,12 @@
      + **StoryPoint**: 4
      + **Risk**: low 
 - # Location
-  - ## US 09.01.01
+  - ## US 09.01.01[DONE]
      + **Story**:  As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book.
      + **Rationale**: this will enable users to specify a location where they want to hand over the book at, this feature will make it easier for owners to hand out books and increase their comfort as they can pick an appropriate location.
      + **StoryPoint**: 5
      + **Risk**: medium 
-  - ## US 09.02.01
+  - ## US 09.02.01[DONE]
      + **Story**:  As a borrower, I want to view the geo location of where to receive a book I will be borrowing.
      + **Rationale**: this will allow users to plan ahead and set their expectations when going to receive their borrowed book,
      + **StoryPoint**: 6
