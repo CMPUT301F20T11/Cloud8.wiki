@@ -81,6 +81,18 @@
   * Update UML
   * Update Storyboard
 # November 23-29
+* Have done
+  * US 05.01.01 - Accepting requests
+  * US 05.03.01 - Accepting notifications
+  * US 06.xx.xx - Borrowing
+  * US 07.xx.xx - Returning
+  * Major/Minor bug fixes
+  * Final testing
+  * Update UML
+  * Update UI
+  * Update Storyboard 
+  * Javadoc created
+  * Make demo video
   
 
 
