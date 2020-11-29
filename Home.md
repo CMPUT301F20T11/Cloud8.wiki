@@ -1,5 +1,5 @@
 # Welcome to the Cloud8 wiki!
-<img src="https://avatars2.githubusercontent.com/u/38020079?v=4" size="200">
+<img src="https://avatars2.githubusercontent.com/u/38020079?v=4" width="200">
 ### Team Members:
 
 - [Ahmad Amali](https://github.com/AhmadAmali)
