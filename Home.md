@@ -1,4 +1,4 @@
-![](doc/images/cloud8_banner.jpg)
+[](doc/images/cloud8_banner.jpg)
 
 # Welcome to the Cloud8 wiki!
 ### Team Members:
