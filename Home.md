@@ -1,7 +1,7 @@
 # Welcome to the Cloud8 wiki!
 
 ### Cloud8 Members:
-<img src="doc/images/cloud8_banner.jpg">
+<img src="Cloud8/doc/images/cloud8_banner.jpg">
 
 <table>
    <tr>
