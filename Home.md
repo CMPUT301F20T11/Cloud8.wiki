@@ -13,13 +13,12 @@
 <td><img src="https://avatars3.githubusercontent.com/u/71898694?v=4" width="200"></td>
    </tr>
    <tr>
-<td><a href="https://github.com/AhmadAmali" target="_top">Ahmad Amali</a></td>
-        <td>[Ahmad Amali](https://github.com/AhmadAmali)</td>
-	<td>Andrew Wood</td>
-	<td>Edlee Ducay</td>
-	<td>Ivan Penales</td>
-	<td>Ryan Moro</td>
-	<td>ZiQing Ma</td>
+        <td><a href="https://github.com/AhmadAmali" target="_top">Ahmad Amali</a></td>
+        <td><a href="https://github.com/andrewwoood" target="_top">Andrew Wood</a></td>
+	<td><a href="https://github.com/EdleeDucay" target="_top">Edlee Ducay</a></td>
+	<td><a href="https://github.com/navibryle" target="_top">Ivan Penales</a></td>
+	<td><a href="https://github.com/ryanmoro97" target="_top">Ryan Moro</a></td>
+	<td><a href="https://github.com/zma9216" target="_top">ZiQing Ma</a></td>
     </tr>
 <tr>
 </table>
