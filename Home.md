@@ -1,6 +1,6 @@
 # Welcome to the Cloud8 wiki!
 
-### Cloud8 Members:
+## Cloud8 Members:
 
 <table>
    <tr>
