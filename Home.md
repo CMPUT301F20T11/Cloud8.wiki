@@ -2,12 +2,28 @@
 
 ### Team Members:
 
-First Header | Second Header
------------- | -------------
-Content from cell 1 | Content from cell 2
-Content in the first column | Content in the second column
 
-<img src="https://avatars2.githubusercontent.com/u/38020079?v=4" width="100"> | <td><img src="https://avatars3.githubusercontent.com/u/23269446?v=4" width="100">
+<table>
+   <tr>
+       <td><img src="https://avatars2.githubusercontent.com/u/38020079?v=4" width="200"></td>
+       <td><img src="https://avatars3.githubusercontent.com/u/23269446?v=4" width="200"></td>
+<td><img src="https://avatars2.githubusercontent.com/u/55123805?v=4" width="200"></td>
+<td><img src="https://avatars0.githubusercontent.com/u/36421303?v=4" width="200"></td>
+<td><img src="https://avatars0.githubusercontent.com/u/36421303?v=4.png" width="200"></td>
+<td><img src="https://avatars3.githubusercontent.com/u/71898694?v=4" width="200"></td>
+   </tr>
+   <tr>
+        <td>Ahmad Amali</td>
+	<td>Andrew Wood</td>
+	<td>Edlee Ducay</td>
+	<td>Ivan Penales</td>
+	<td>Ryan Moro</td>
+	<td>ZiQing Ma</td>
+    </tr>
+<tr>
+</table>
+
+
 - [Ahmad Amali](https://github.com/AhmadAmali)
 - [Andrew Wood](https://github.com/andrewwoood)
 - [Edlee Ducay](https://github.com/EdleeDucay)
