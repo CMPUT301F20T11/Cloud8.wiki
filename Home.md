@@ -13,6 +13,7 @@
 <td><img src="https://avatars3.githubusercontent.com/u/71898694?v=4" width="200"></td>
    </tr>
    <tr>
+<td><a href="https://github.com/AhmadAmali" target="_top">Ahmad Amali</a></td>
         <td>[Ahmad Amali](https://github.com/AhmadAmali)</td>
 	<td>Andrew Wood</td>
 	<td>Edlee Ducay</td>
