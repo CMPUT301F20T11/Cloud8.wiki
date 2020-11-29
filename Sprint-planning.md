@@ -7,6 +7,7 @@
   * Create core activities 
 # October 19-25
 * Have done
+  * Skeleton code created (Group)
   * Isbn api lookup (Ivan)
   * Scan Book api (Andrew)
   * login/signup activities (Ahmad)
