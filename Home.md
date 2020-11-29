@@ -1,5 +1,5 @@
 # Welcome to the Cloud8 wiki!
-
+<img src="doc/images/booktracker_banner.jpg" />
 ![title](doc/images/cloud9_banner.jpg)
 ### Cloud8 Members:
 
