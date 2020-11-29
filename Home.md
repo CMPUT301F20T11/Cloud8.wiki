@@ -1,8 +1,8 @@
 # Welcome to the Cloud8 wiki!
 
+![](doc/images/cloud9_banner)
 ### Cloud8 Members:
 
-<img src="doc/images/cloud9_banner" width="200">
 <table>
    <tr>
        <td><img src="https://avatars2.githubusercontent.com/u/38020079?v=4" width="200"></td>
