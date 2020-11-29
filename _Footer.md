@@ -1,1 +1,1 @@
-![](doc/images/cloud8_banner.jpg)
+![](https://github.com/CMPUT301F20T11/Cloud8/blob/master/doc/images/cloud8_banner.jpg)
