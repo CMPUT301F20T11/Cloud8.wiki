@@ -1,6 +1,6 @@
 # Welcome to the Cloud8 wiki!
-
-### Team Members:
+<img src="doc/images/cloud8_banner.jpg">
+### Cloud8 Members:
 
 
 <table>
