@@ -13,7 +13,7 @@
 <td><img src="https://avatars3.githubusercontent.com/u/71898694?v=4" width="200"></td>
    </tr>
    <tr>
-        <td>Ahmad Amali</td>
+        <td>[Ahmad Amali](https://github.com/AhmadAmali)</td>
 	<td>Andrew Wood</td>
 	<td>Edlee Ducay</td>
 	<td>Ivan Penales</td>
@@ -24,7 +24,7 @@
 </table>
 
 
-- [Ahmad Amali](https://github.com/AhmadAmali)
+- 
 - [Andrew Wood](https://github.com/andrewwoood)
 - [Edlee Ducay](https://github.com/EdleeDucay)
 - [Ivan Penales](https://github.com/navibryle)
