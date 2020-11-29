@@ -1,8 +1,8 @@
 # Welcome to the Cloud8 wiki!
+
+### Cloud8 Members:
 <img src="doc/images/booktracker_banner.jpg" />
 ![title](doc/images/cloud9_banner.jpg)
-### Cloud8 Members:
-
 <table>
    <tr>
        <td><img src="https://avatars2.githubusercontent.com/u/38020079?v=4" width="200"></td>
