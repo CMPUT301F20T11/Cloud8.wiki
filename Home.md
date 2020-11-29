@@ -1,5 +1,5 @@
 # Welcome to the Cloud8 wiki!
-[](doc/images/cloud8_banner.jpg)
+![](doc/images/cloud8_banner.jpg)
 ### Team Members:
 
 - [Ahmad Amali](https://github.com/AhmadAmali)
