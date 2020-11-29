@@ -1,13 +1,13 @@
 # October 12-18
 * Have done
-  * Started and finished uml Diagram (Group effort)
-  * Started and finished StoryBoard mockup (Group effort)
+  * Started and finished uml Diagram (Ivan)
+  * Started and finished StoryBoard mockup (Ivan/Ryan/Edlee)
 * To do
   * Create firestore database 
   * Create core activities 
 # October 19-25
 * Have done
-  * Skeleton code created (Group)
+  * Skeleton code created (Ivan/Ryan)
   * Isbn api lookup (Ivan)
   * Scan Book api (Andrew)
   * login/signup activities (Ahmad)
@@ -17,14 +17,15 @@
   * Implement gps api
 # October 26-November 1
 * Have done
+  * Update UML(Ivan)
   * Navigation activities (Ryan)
   * Fragmented layouts (Ryan)
   * Book Entity (Edlee/Ivan)
   * BookAdapter (Edlee)
   * firestore database (Ivan)
   * US 01.01.01 - Added books (Edlee)
-  * US 01.03.01 - Added book status (Edlee)
-  * US 01.04.01 - Added book collection (Edlee)
+  * US 01.03.01 - Added book status (Edlee/Ivan)
+  * US 01.04.01 - Added book collection (Edlee/Ivan)
   * US 02.01.01 - User profile (Zi)
   * US 02.02.01 - Edit user profile (Zi)
 * To do
@@ -46,6 +47,7 @@
   * US 08.02.01 - Delete photo 
 # November 9-15
 * Have done
+  * Implemented continuous integration (Ivan)
   * US 01.02.01 - Book scan (Andrew)
   * US 01.05.01 - Book list filter (Ivan/Ryan)
   * US 04.02.01 - Requested fragment (Edlee)
@@ -67,7 +69,7 @@
   * US 02.03.01 - View user (Zi/Ivan)
   * US 03.01.01 - Find book fragment (Zi)
   * US 03.02.01 - Find book result adapter (Zi)
-  * US 04.01.01 - Requesting available books (Edlee/Ivan)
+  * US 04.01.01 - Requesting available books (Edlee)
   * US 04.02.01 - Request books fragment (Edlee)
   * US 04.04.01 - Incoming requests fragment (Edlee)
   * US 05.02.01 - Declining requests (Ivan)
