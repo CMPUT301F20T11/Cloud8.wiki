@@ -1,0 +1,1 @@
+![](doc/images/cloud8_banner.jpg)
