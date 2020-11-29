@@ -1,5 +1,5 @@
 # Welcome to the Cloud8 wiki!
-
+![](https://github.com/CMPUT301F20T11/Cloud8/blob/master/doc/images/cloud8_banner.jpg)
 ## Cloud8 Members:
 
 <table>
