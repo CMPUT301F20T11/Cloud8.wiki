@@ -1,7 +1,7 @@
 # Welcome to the Cloud8 wiki!
 
 ### Cloud8 Members:
-<img src="doc/images/booktracker_banner.jpg" />
+
 
 <table>
    <tr>
@@ -23,7 +23,7 @@
 <tr>
 </table>
 
-
+<img src="doc/images/booktracker_banner.jpg" />
 - [Ahmad Amali](https://github.com/AhmadAmali)
 - [Andrew Wood](https://github.com/andrewwoood)
 - [Edlee Ducay](https://github.com/EdleeDucay)
