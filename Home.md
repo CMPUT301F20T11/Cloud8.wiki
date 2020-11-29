@@ -11,7 +11,6 @@
 <td><img src="https://avatars0.githubusercontent.com/u/36421303?v=4" width="200"></td>
 <td><img src="https://avatars0.githubusercontent.com/u/36421303?v=4.png" width="200"></td>
 <td><img src="https://avatars3.githubusercontent.com/u/71898694?v=4" width="200"></td>
-<td><img src="doc/images/booktracker_banner.jpg"></td>
    </tr>
    <tr>
         <td>Ahmad Amali</td>
