@@ -1,7 +1,8 @@
 # Welcome to the Cloud8 wiki!
-<img src="https://avatars2.githubusercontent.com/u/38020079?v=4" width="200">
+
 ### Team Members:
 
+|<img src="https://avatars2.githubusercontent.com/u/38020079?v=4" width="200">|
 - [Ahmad Amali](https://github.com/AhmadAmali)
 - [Andrew Wood](https://github.com/andrewwoood)
 - [Edlee Ducay](https://github.com/EdleeDucay)
