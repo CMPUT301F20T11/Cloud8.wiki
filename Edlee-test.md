@@ -1,7 +1,8 @@
 | Login | Sign Up | Add Book | Edit Book |
 | :---: | :---: | :---: | :---: |
-| ![](images/Login.png =200x) | <img width="200" src="images/Login.png" /> |
-| git diff | Show file differences that haven't been staged |
+| <img width="200" src="images/Login.png" /> | <img width="200" src="images/Sign Up.png" /> | <img width="200" src="images/Add Book.png" /> | <img width="200" src="images/Add Book.png" /> |
+| git diff | Show file differences that haven't been staged | hello | hi |
+
 
 <table>
   <tr>
