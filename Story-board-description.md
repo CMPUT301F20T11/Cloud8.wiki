@@ -71,7 +71,7 @@
     <th>Description</th>
   </tr>
   <tr>
-    <td><img width="200" src="images/Find Books.png" /></td>
+    <td><img width="200" src="images/Find Books.png"/></td>
     <td>Initially displays all the books in the database for the user to explore (Sorted alphabetically). The main function of the screen is to perform a search using a keyword to match a books description (at least title, author, description or isbn).</td>
   </tr>
 </table>
@@ -82,7 +82,7 @@
     <th>Description</th>
   </tr>
   <tr>
-    <td><img width="200" src="images/Incoming Requests.png" /></td>
+    <td><img width="200" src="images/Incoming Requests.png"/></td>
     <td>Displays all the requests to books the user owns that have been made by other users. Has the ability to accept the request which transfers over to the set geo location screen or decline the request removing the other users request as well.</td>
   </tr>
 </table>
