@@ -1,6 +1,6 @@
 
-1. <div><img width="200" src="images/Accepted Requests.png"/><span>text</span></div>
-2. <img width="200" src="images/Sign Up.png"/>
+* <div><img width="200" src="images/Accepted Requests.png"/><span>text</span></div>
+* <img width="200" src="images/Sign Up.png"/>
 <img width="200" src="images/Add Book.png"/>
 <img width="200" src="images/Edit Book.png"/>
 <img width="200" src="images/Filter.png"/>
