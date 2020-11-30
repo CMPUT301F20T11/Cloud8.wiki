@@ -1,1 +1,1 @@
-[[images/UImock1.png]]
+![](doc/images/ui_storyboard.png)
