@@ -1,5 +1,5 @@
 
-<div><img width="200" src="images/Accepted Requests.png"/><span style="position:absoloute; top:50%; left:50%">text</span></div>
+<div><img width="200" src="images/Accepted Requests.png"/><span style="position:absolute; top:50%; left:50%">text</span></div>
 <img width="200" src="images/Sign Up.png"/>
 <img width="200" src="images/Add Book.png"/>
 <img width="200" src="images/Edit Book.png"/>
