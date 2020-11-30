@@ -2,11 +2,11 @@
 <table>
   <tr>
     <th>Accepted Requests</th>
-    <th>This will display all the books that have been accepted</th>
+    <th>Description</th>
   </tr>
   <tr>
     <td><img width="200" src="images/Accepted Requests.png" float="left"/></td>
-    <td>REEE</td>
+    <td>This will display all the books that have been accepted</td>
   </tr>
 <table>
 <div><img width="200" src="images/Accepted Requests.png" float="left"/><p>text</p></div>
