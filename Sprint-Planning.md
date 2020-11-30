@@ -10,7 +10,7 @@
   * Skeleton code created (Ivan/Ryan)
   * Isbn api lookup (Ivan)
   * Scan Book api (Andrew)
-  * login/signup activities (Ahmad)
+  * login/signup activities (Ahmad/Ryan)
   * Addbook activity (Edlee)
 * To do
   * Create firestore database 
@@ -18,7 +18,8 @@
 # October 26-November 1
 * Have done
   * Update UML(Ivan)
-  * Navigation activities (Ryan)
+  * Navigation drawer (Ryan)
+  * Activity Navigation (Ryan)
   * Fragmented layouts (Ryan)
   * Book Entity (Edlee/Ivan)
   * BookAdapter (Edlee)
