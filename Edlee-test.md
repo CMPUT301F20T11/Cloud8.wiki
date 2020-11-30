@@ -1,5 +1,5 @@
 
-<table>
+<table style="text-align:center">
   <tr>
     <th>Login</th>
     <th>Sign Up</th>
