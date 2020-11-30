@@ -1,1 +1,1 @@
-<img src="doc/images/ui_storyboard.png" />
+![](https://github.com/CMPUT301F20T11/Cloud8/blob/master/doc/images/ui_storyboard.png)
