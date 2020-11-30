@@ -1,5 +1,5 @@
 <p align="center">
-	<img width="200" src="doc/images/UI/Login.png"/>
+	<img width="200" src="images/Accepted Requests.png"/>
 	<img width="200" src="doc/images/UI/Sign Up.png"/>
 	<img width="200" src="doc/images/UI/Add Book.png"/>
 	<img width="200" src="doc/images/UI/Edit Book.png"/>
