@@ -1,4 +1,8 @@
-
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
 <div><img width="200" src="images/Accepted Requests.png"/><span>text</span></div>
 <img width="200" src="images/Sign Up.png"/>
 <img width="200" src="images/Add Book.png"/>
