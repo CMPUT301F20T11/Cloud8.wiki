@@ -71,7 +71,7 @@
     <th>Description</th>
   </tr>
   <tr>
-    <td><img width="200" src="images/Find Books.png" style="widht:100px;"/></td>
+    <td><img width="200" src="images/Find Books.png" style="width:100px;"/></td>
     <td>Initially displays all the books in the database for the user to explore (Sorted alphabetically). The main function of the screen is to perform a search using a keyword to match a books description (at least title, author, description or isbn).</td>
   </tr>
 </table>
