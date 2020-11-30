@@ -67,7 +67,7 @@
 # November 16-22
 * Have done
   * Team logo and app icon created (Edlee)
-  * US 02.03.01 - View user (Zi/Ivan)
+  * US 02.03.01 - View user (Zi/Ivan/Ryan)
   * US 03.01.01 - Find book fragment (Zi)
   * US 03.02.01 - Find book result adapter (Zi)
   * US 04.01.01 - Requesting available books (Edlee)
@@ -90,6 +90,8 @@
   * US 05.03.01 - Accepting notifications (Ivan)
   * US 06.xx.xx - Borrowing (Andrew/Ahmad)
   * US 07.xx.xx - Returning (Andrew/Ahmad)
+  * GPS permission cases (Ryan)
+  * US 09.02.01 - ViewGeo (Ryan)
   * Major/Minor bug fixes (Group effort)
   * Final testing (Group effort)
   * Update UML (Ahmad)
