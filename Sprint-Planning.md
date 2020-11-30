@@ -71,7 +71,7 @@
   * US 03.01.01 - Find book fragment (Zi)
   * US 03.02.01 - Find book result adapter (Zi)
   * US 04.01.01 - Requesting available books (Edlee)
-  * US 04.02.01 - Request books fragment (Edlee)
+  * US 04.02.01 - Request books fragment (Edlee/Zi)
   * US 04.04.01 - Incoming requests fragment (Edlee)
   * US 05.02.01 - Declining requests (Ivan)
   * US 09.01.01 - Geo location specification (Ryan/Ahmad)
