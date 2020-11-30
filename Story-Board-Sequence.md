@@ -1,1 +1,1 @@
-![](doc/images/ui_storyboard.png)
+<img src="doc/images/ui_storyboard.png" />
