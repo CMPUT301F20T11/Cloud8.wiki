@@ -87,16 +87,103 @@
   </tr>
 </table>
 
+<table>
+  <tr>
+    <th>Accepted Requests</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td><img width="200" src="images/Incoming Requests.png"/></td>
+    <td>This will display all the books that have been accepted</td>
+  </tr>
+</table>
 
-<img width="200" src="images/Incoming Requests.png"/>
-<img width="200" src="images/Accepted Requests.png"/>
-<img width="200" src="images/Requested.png"/>
-<img width="200" src="images/NavDrawer.png"/>
-<img width="200" src="images/Profile.png"/>
-<img width="200" src="images/Edit Profile.png"/>
-<img width="200" src="images/Scan.png"/>
-<img width="200" src="images/View Book.png"/>
-<img width="200" src="images/View User.png"/>
-<img width="200" src="images/SetGeo.png"/>
-<img width="200" src="images/ViewGeo.png"/>
+<table>
+  <tr>
+    <th>Accepted Requests</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td><img width="200" src="images/Accepted Requests.png"/></td>
+    <td>This will display all the books that have been accepted</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th>Accepted Requests</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td><img width="200" src="images/Requested.png"/></td>
+    <td>This will display all the books that have been accepted</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th>Accepted Requests</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td><img width="200" src="images/NavDrawer.png"/></td>
+    <td>This will display all the books that have been accepted</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th>Accepted Requests</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td><img width="200" src="images/Edit Profile.png"/></td>
+    <td>This will display all the books that have been accepted</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th>Accepted Requests</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td><img width="200" src="images/View Book.png"/></td>
+    <td>This will display all the books that have been accepted</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th>Accepted Requests</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td><img width="200" src="images/View User.png"/></td>
+    <td>This will display all the books that have been accepted</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th>Accepted Requests</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td><img width="200" src="images/SetGeo.png"/></td>
+    <td>This will display all the books that have been accepted</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th>Accepted Requests</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td><img width="200" src="images/ViewGeo.png"/></td>
+    <td>This will display all the books that have been accepted</td>
+  </tr>
+</table>
+
 	
