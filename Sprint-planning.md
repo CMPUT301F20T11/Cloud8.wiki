@@ -93,7 +93,7 @@
   * Final testing (Group effort)
   * Update UML (Ahmad)
   * Update UI (Edlee)
-  * Update Storyboard (Zi/Ahmad)
+  * Update Storyboard (Ryan)
   * Javadoc created (Edlee)
   * Make demo video (Group)
   
