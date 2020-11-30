@@ -1,6 +1,6 @@
 | Login | Sign Up | Add Book | Edit Book |
 | :---: | :---: | :---: | :---: |
-| ![](images/Login.png =200x) | List all new or modified files |
+| ![](images/Login.png =200x) | <img width="200" src="images/Login.png" /> |
 | git diff | Show file differences that haven't been staged |
 
 <table>
