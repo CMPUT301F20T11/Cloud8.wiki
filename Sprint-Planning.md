@@ -99,6 +99,7 @@
   * Update Storyboard (Ryan)
   * Javadoc created (Edlee)
   * Make demo video (Group)
+  * Edit demo video (Ryan)
   
 
 
