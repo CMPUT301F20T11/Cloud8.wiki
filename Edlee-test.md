@@ -7,10 +7,10 @@
     <th>Edit Book</th>
   </tr>
   <tr>
-   <td><img width="200" src="images/Login.png" /></td>
-   <td><img width="200" src="images/Sign Up.png" /></td>
-   <td><img width="200" src="images/Add Book.png" /></td>
-   <td><img width="200" src="images/Edit Book.png" /></td>
+   <td><img width="150" src="images/Login.png" /></td>
+   <td><img width="150" src="images/Sign Up.png" /></td>
+   <td><img width="150" src="images/Add Book.png" /></td>
+   <td><img width="150" src="images/Edit Book.png" /></td>
   </tr>
   <tr>
    <td>This is the login screen where users are required to login. New users can press the sign up button to take them into the sign up screen</td>
