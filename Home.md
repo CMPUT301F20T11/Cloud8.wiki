@@ -25,4 +25,4 @@
 
 - [**Check out our Trello board**](https://trello.com/b/1qrhQzPa/cloud8)
 - [**Demo video**](https://drive.google.com/file/d/1fOqS-CiFxOXBBQaB_OlFoU2_yyPWCcxK/view)
-- [MIT License](https://github.com/CMPUT301F20T11/Cloud8/blob/master/LICENSE)
+- [**MIT License**](https://github.com/CMPUT301F20T11/Cloud8/blob/master/LICENSE)
