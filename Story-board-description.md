@@ -5,12 +5,21 @@
     <th>Description</th>
   </tr>
   <tr>
-    <td><img width="200" src="images/Accepted Requests.png" float="left"/></td>
+   <td><img width="200" src="images/Accepted Requests.png" float="left"/></td>
     <td>This will display all the books that have been accepted</td>
   </tr>
 <table>
-<div><img width="200" src="images/Accepted Requests.png" float="left"/><p>text</p></div>
-<img width="200" src="images/Sign Up.png"/>
+<table>
+  <tr>
+    <th>Accepted Requests</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td><img width="200" src="images/Sign Up.png"/></td>
+    <td>This will display all the books that have been accepted</td>
+  </tr>
+<table>
+
 <img width="200" src="images/Add Book.png"/>
 <img width="200" src="images/Edit Book.png"/>
 <img width="200" src="images/Filter.png"/>
